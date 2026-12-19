@@ -3,89 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dipesh Raj Joshi | Personal Website</title>
-        <meta name="description" content="Official personal website of Dipesh Raj Joshi from Kanchanpur, Sudurpashchim Province, Nepal. Grade 11 Science student in Kathmandu, cricket enthusiast, and aspiring IT engineer.">
-    <meta name="keywords" content="Dipesh Raj Joshi, Dipesh Joshi Nepal, Dipesh Raj Joshi Kanchanpur, Sudurpashchim">
+    <title>Dipesh Raj Joshi | Official Profile &amp; Portfolio</title>
+    <meta name="description" content="Official personal profile of Dipesh Raj Joshi from Gulariya Chinimill, Krishnapur-5, Kanchanpur, Sudurpashchim, Nepal. Son of Dev Datt Joshi and Susma Devi Joshi, SEE graduate from Shree Saraswati Vidya Niketan, Grade 11 Science student in Kathmandu, and aspiring Second Lieutenant.">
+    <meta name="keywords" content="Dipesh Raj Joshi, Dipesh Joshi Nepal, Dipesh Raj Joshi Kanchanpur, Gulariya Chinimill, Shree Saraswati Vidya Niketan Krishnapur, Dev Datt Joshi, Susma Devi Joshi, Second Lieutenant Nepal">
+    <meta name="author" content="Dipesh Raj Joshi">
+    <meta property="og:title" content="Dipesh Raj Joshi | Official Profile">
+    <meta property="og:description" content="Personal website of Dipesh Raj Joshi from Gulariya Chinimill, Kanchanpur, Nepal. Aspiring Second Lieutenant &amp; Grade 11 Science student.">
+    <meta property="og:image" content="45b95340c21c2e94ad7dd685c9dc55a7.webp">
+    <meta property="og:type" content="profile">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dipesh Raj Joshi",
+      "alternateName": ["Dipesh Joshi", "Dipesh Raj Joshi Nepal"],
+      "image": "45b95340c21c2e94ad7dd685c9dc55a7.webp",
+      "jobTitle": "Grade 11 Science Student & Aspiring Second Lieutenant",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Shree Saraswati Vidya Niketan, Krishnapur-5, Kanchanpur"
+      },
+      "parent": [
+        { "@type": "Person", "name": "Dev Datt Joshi" },
+        { "@type": "Person", "name": "Susma Devi Joshi" }
+      ],
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Gulariya Chinimill, Krishnapur-5, Kanchanpur, Sudurpashchim Province, Nepal"
+      }
+    }
+    </script>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            background-color: #0f172a;
+            background: radial-gradient(circle at top right, #1e293b, #090d16 65%, #05070c);
             color: #f8fafc;
-            line-height: 1.6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            min-height: 100vh;
         }
         header {
-            background: #1e293b;
-            padding: 20px 10%;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(251, 191, 36, 0.2);
+            padding: 18px 10%;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
-        header h1 {
-            font-size: 1.5rem;
-            color: #38bdf8;
-        }
-        nav a {
-            color: #cbd5e1;
-            text-decoration: none;
-            margin-left: 20px;
-            font-weight: 500;
-        }
-        nav a:hover {
-            color: #38bdf8;
-        }
+        header h1 { font-size: 1.4rem; color: #fbbf24; letter-spacing: 0.5px; }
+        nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #fbbf24; }
         .hero {
             text-align: center;
-            padding: 100px 20px;
+            padding: 85px 20px 60px;
             max-width: 800px;
             margin: auto;
         }
-        .hero h2 {
-            font-size: 2.8rem;
-            margin-bottom: 15px;
+        .avatar {
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fbbf24;
+            box-shadow: 0 0 30px rgba(251, 191, 36, 0.35);
+            margin-bottom: 20px;
         }
-        .hero p {
-            font-size: 1.2rem;
-            color: #94a3b8;
-            margin-bottom: 30px;
+        .badge {
+            display: inline-block;
+            background: rgba(251, 191, 36, 0.15);
+            color: #fbbf24;
+            border: 1px solid rgba(251, 191, 36, 0.4);
+            padding: 5px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
+        .hero h2 { font-size: 2.7rem; margin-bottom: 12px; color: #ffffff; }
+        .hero p { font-size: 1.15rem; color: #94a3b8; margin-bottom: 26px; }
         .btn {
-            background: #38bdf8;
-            color: #0f172a;
+            display: inline-block;
+            background: linear-gradient(135deg, #fbbf24, #d97706);
+            color: #090d16;
             padding: 12px 28px;
-            border-radius: 6px;
+            border-radius: 8px;
             text-decoration: none;
-            font-weight: bold;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(251, 191, 36, 0.3);
             transition: 0.3s;
         }
-        .btn:hover {
-            background: #0284c7;
-            color: #fff;
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(251, 191, 36, 0.5); }
+        .section { padding: 50px 10%; max-width: 1000px; margin: auto; }
+        .section h2 {
+            font-size: 1.8rem;
+            color: #fbbf24;
+            margin-bottom: 20px;
+            border-left: 4px solid #fbbf24;
+            padding-left: 12px;
         }
-        .section {
-            padding: 60px 10%;
-            max-width: 1000px;
-            margin: auto;
+        .bio-box {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            padding: 28px;
+            border-radius: 12px;
+            color: #e2e8f0;
         }
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 15px; }
         .card {
-            background: #1e293b;
-            padding: 25px;
-            border-radius: 8px;
+            background: rgba(30, 41, 59, 0.65);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            padding: 24px;
+            border-radius: 12px;
+            transition: 0.3s;
         }
+        .card:hover { border-color: rgba(251, 191, 36, 0.5); transform: translateY(-3px); }
+        .card h3 { color: #38bdf8; margin-bottom: 8px; font-size: 1.15rem; }
+        .card.primary-aim { border-color: rgba(251, 191, 36, 0.45); background: linear-gradient(145deg, rgba(30, 41, 59, 0.85), rgba(251, 191, 36, 0.08)); }
+        .card.primary-aim h3 { color: #fbbf24; }
         footer {
             text-align: center;
             padding: 30px;
-            background: #1e293b;
+            background: rgba(15, 23, 42, 0.9);
+            border-top: 1px solid rgba(148, 163, 184, 0.15);
             color: #64748b;
             margin-top: 50px;
         }
@@ -97,49 +142,77 @@
         <h1>Dipesh Raj Joshi</h1>
         <nav>
             <a href="#about">About</a>
-            <a href="#projects">Interests &amp; Goals</a>
+            <a href="#background">Background</a>
+            <a href="#goals">Goals</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <section class="hero">
+        <img src="45b95340c21c2e94ad7dd685c9dc55a7.webp" alt="Dipesh Raj Joshi - Gulariya Chinimill, Kanchanpur, Nepal" class="avatar">
+        <div class="badge">First Aim: Second Lieutenant</div>
         <h2>Hi, I'm Dipesh Raj Joshi</h2>
-        <p>Grade 11 Science Student, Class Representative, Cricket Enthusiast, and Aspiring IT &amp; Engineering Student from Sudurpashchim Province, Nepal.</p>
-        <a href="#projects" class="btn">Explore My Journey</a>
+        <p>Aspiring Second Lieutenant, Grade 11 Science Student, Class Representative, and Cricket Enthusiast from Gulariya Chinimill, Kanchanpur, Nepal.</p>
+        <a href="#goals" class="btn">Explore My Goals</a>
     </section>
 
     <section id="about" class="section">
         <h2>About Me</h2>
-        <p style="margin-top: 10px; color: #cbd5e1;">
-            Namaste! My name is <strong>Dipesh Raj Joshi</strong>. I am originally from <strong>Kanchanpur, Sudurpashchim Province, Nepal</strong>, and I am currently based in <strong>Kathmandu</strong> pursuing my +2 studies in the <strong>Grade 11 Science stream</strong>. Alongside my studies and serving as my Class Representative (CR), I love playing cricket, organizing local sports events, creating digital content, and learning new technologies like C programming and web development.
-        </p>
+        <div class="bio-box">
+            <p>
+                Namaste! My name is <strong>Dipesh Raj Joshi</strong>. My hometown is <strong>Gulariya Chinimill, Krishnapur-5, Kanchanpur</strong> in <strong>Sudurpashchim Province, Nepal</strong>. I am the proud son of <strong>Dev Datt Joshi</strong> and <strong>Susma Devi Joshi</strong>.
+            </p>
+            <p style="margin-top: 12px;">
+                I completed my Class 10 (SEE) graduation from <strong>Shree Saraswati Vidya Niketan, Krishnapur-5, Kanchanpur</strong>, and I am currently based in <strong>Kathmandu</strong> pursuing my +2 in the <strong>Grade 11 Science stream</strong> while serving as my Class Representative (CR). My <strong>first and ultimate aim in life is to become a Second Lieutenant</strong> and serve with honor and discipline.
+            </p>
+        </div>
     </section>
 
-    <section id="projects" class="section">
-        <h2>My Interests &amp; Goals</h2>
+    <section id="background" class="section">
+        <h2>Family &amp; Education</h2>
         <div class="cards">
             <div class="card">
-                <h3>Academics &amp; Leadership</h3>
-                <p style="color: #94a3b8; margin-top: 8px;">Studying Science and Computer Science in Grade 11 while leading my classmates as Class Representative in Kathmandu.</p>
+                <h3>Family &amp; Roots</h3>
+                <p>Son of <strong>Dev Datt Joshi</strong> and <strong>Susma Devi Joshi</strong>, proudly representing <strong>Gulariya Chinimill, Krishnapur-5, Kanchanpur</strong>.</p>
+            </div>
+            <div class="card">
+                <h3>School Graduation</h3>
+                <p>Graduated Class 10 (SEE) from <strong>Shree Saraswati Vidya Niketan</strong> in Krishnapur-5, Kanchanpur.</p>
+            </div>
+            <div class="card">
+                <h3>Current Studies</h3>
+                <p>Studying <strong>Grade 11 Science</strong> and Computer Science in Kathmandu, leading classmates as Class Representative.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="goals" class="section">
+        <h2>My Aims &amp; Interests</h2>
+        <div class="cards">
+            <div class="card primary-aim">
+                <h3>First Aim: Second Lieutenant</h3>
+                <p>Focused on physical fitness, leadership, and discipline with the primary goal of becoming a <strong>Second Lieutenant</strong>.</p>
             </div>
             <div class="card">
                 <h3>Cricket &amp; Sports</h3>
-                <p style="color: #94a3b8; margin-top: 8px;">Passionate about playing cricket, supporting Sudurpaschim Royals, and helping coordinate local tournaments like the Bandevi Premier League.</p>
+                <p>Passionate cricket player, loyal supporter of Sudurpaschim Royals, and organizer of local tournaments like the Bandevi Premier League.</p>
             </div>
             <div class="card">
-                <h3>Future Tech Goals</h3>
-                <p style="color: #94a3b8; margin-top: 8px;">Building digital content, learning coding, and preparing to study IT or Engineering in South Korea after completing +2.</p>
+                <h3>Tech &amp; Future Path</h3>
+                <p>Learning C programming and web development, creating digital content, and exploring IT &amp; Engineering opportunities in South Korea.</p>
             </div>
         </div>
     </section>
 
     <section id="contact" class="section">
         <h2>Contact</h2>
-        <p style="margin-top: 10px; color: #cbd5e1;">Want to connect or collaborate? Reach out to me at: <strong>dipeshjoshi557@gmail.com</strong></p>
+        <div class="bio-box">
+            <p>Want to connect or collaborate? Reach out to me at: <strong>dipeshjoshi557@gmail.com</strong></p>
+        </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 Dipesh Raj Joshi. Made in Nepal.</p>
+        <p>&copy; 2026 Dipesh Raj Joshi | Gulariya Chinimill, Kanchanpur, Nepal</p>
     </footer>
 
 </body>
